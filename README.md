@@ -1,111 +1,318 @@
-# Signalist: Trading Platform
+# 📈 SIGNALIST — Intelligent Stock Market Platform
 
-Signalist is a web-based stock market platform built with Next.js. It combines live market views, stock detail pages with charts and financials, search, account authentication, and personalized market email digests in one dark, responsive interface.
+<p align="center">
+  <img src="https://img.shields.io/badge/Signalist-Stock%20Market%20Platform-16A34A?style=for-the-badge&logo=stockx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Active%20Development-22C55E?style=for-the-badge" />
+</p>
 
-## Features
+<h3 align="center">
+  Market Intelligence. Real-Time Insights. Smarter Decisions.
+</h3>
 
-- **Live market dashboard:** market overview, stock heatmap, top stories, and market quotes (TradingView widgets).
-- **Stock detail pages:** symbol summary, advanced candlestick and baseline charts, technical analysis, company profile, and financials.
-- **Stock search:** command palette search (`Ctrl + K` or `⌘ K`) powered by Finnhub.
-- **Accounts:** email and password sign-up and sign-in with Better Auth, stored in MongoDB.
-- **User profile:** your name, username, email, account date, and status, shown only to you.
-- **Market emails:** welcome email on sign-up and a daily news summary, sent through Inngest and Nodemailer, with summaries written by Google Gemini.
-- **Design:** a black and green theme across the app, with market graphs on the dashboard and motion that respects the reduced-motion setting.
+<p align="center">
+  A modern stock market intelligence platform designed to make financial market information more accessible through live market data, interactive stock analytics, company insights, and AI-powered news summaries.
+</p>
 
-## Tech stack
+<p align="center">
+  <a href="https://github.com/ayushi857-dev/signalist-trading-platform">
+    <img src="https://img.shields.io/badge/Explore%20Repository-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="#-features">
+    <img src="https://img.shields.io/badge/Explore%20Features-16A34A?style=for-the-badge" />
+  </a>
+  <a href="#-getting-started">
+    <img src="https://img.shields.io/badge/Quick%20Start-2563EB?style=for-the-badge" />
+  </a>
+  <a href="#-connect-with-the-developer">
+    <img src="https://img.shields.io/badge/Meet%20the%20Developer-7C3AED?style=for-the-badge" />
+  </a>
+</p>
 
-| Area | Technology |
-| --- | --- |
-| Framework | Next.js 15 (App Router, Turbopack), React 19, TypeScript |
-| Styling | Tailwind CSS v4, Radix UI, lucide-react icons |
-| Auth | Better Auth (email and password) |
-| Database | MongoDB Atlas with Mongoose |
-| Background jobs | Inngest |
-| Email | Nodemailer (Gmail) |
-| Market data | Finnhub API, TradingView embedded widgets |
-| AI summaries | Google Gemini |
+---
 
-## Getting started
+## 🌟 About the Project
+
+**Signalist** is a full-stack stock market platform built to bring market information, company research, and financial news together in one streamlined experience.
+
+The platform combines modern web technologies with financial data integrations and AI-powered summaries to help users explore market movements and understand company information.
+
+Rather than presenting scattered financial information, Signalist aims to provide a unified interface for discovering stocks, exploring company fundamentals, and following market news.
+
+### 🎯 Project Vision
+
+Build a modern, accessible, and intelligent financial information platform that combines:
+
+- Real-time market information
+- Interactive stock analytics
+- Company fundamentals
+- AI-assisted financial news summaries
+- Secure user authentication
+- Personalized user experiences
+
+---
+
+## ✨ Features
+
+### 📊 1. Live Market Dashboard
+- Market overview and stock quotes.
+- Stock market heatmap.
+- Top financial stories.
+- Market-focused dashboard experience.
+
+### 📈 2. Detailed Stock Analysis
+- Individual stock detail pages.
+- Advanced interactive charts.
+- Technical analysis.
+- Company profiles.
+- Financial information.
+
+### 🔍 3. Instant Stock Search
+- Quickly discover stocks.
+- Keyboard-powered search.
+- `Ctrl + K` / `⌘ + K` shortcut support.
+
+### 🔐 4. Secure Authentication
+- Email and password registration.
+- User sign-in functionality.
+- Better Auth integration.
+- MongoDB-backed user data.
+
+### 👤 5. Personalized User Profiles
+- Personal account information.
+- Name and username.
+- Email and account details.
+
+### 🤖 6. AI-Powered Financial News
+- Google Gemini integration.
+- AI-generated daily news summaries.
+- Welcome email on registration.
+- Automated daily market-news emails.
+
+### 🎨 7. Premium User Interface
+- Modern green-accented design.
+- Responsive interface.
+- Smooth motion and transitions.
+- Reduced-motion accessibility support.
+
+
+## ⚙️ Technology Stack
+
+Signalist is built using a modern full-stack development ecosystem.
+
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, Next.js 15 |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| UI Components | Radix UI, lucide-react |
+| Authentication | Better Auth |
+| Database | MongoDB Atlas, Mongoose |
+| Background Jobs | Inngest |
+| Email Services | Nodemailer, Gmail |
+| Market Data | Finnhub API |
+| Charts & Widgets | TradingView |
+| AI Integration | Google Gemini |
+
+---
+
+## 🏗️ Project Architecture
+
+```text
+signalist-trading-platform/
+│
+├── app/
+│   ├── sign-in/
+│   ├── sign-up/
+│   ├── dashboard/
+│   ├── profile/
+│   └── stocks/
+│
+├── components/
+│   ├── ui/
+│   ├── forms/
+│   ├── navigation/
+│   └── widgets/
+│
+├── database/
+│   ├── models/
+│   └── connections/
+│
+├── lib/
+│   ├── actions/
+│   ├── better-auth/
+│   ├── inngest/
+│   └── nodemailer/
+│
+├── hooks/
+├── middleware/
+├── public/
+├── scripts/
+├── types/
+│
+├── .env.example
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run Signalist locally.
 
 ### Prerequisites
 
-- Node.js 20 or newer
-- A MongoDB Atlas cluster (free tier works)
-- A Finnhub API key
-- A Gmail address with an app password
-- A Google Gemini API key
+Make sure you have:
 
-### 1. Install
+- Node.js 20 or newer
+- npm
+- MongoDB Atlas account
+- Finnhub API key
+- Gmail account with an App Password
+- Google Gemini API key
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/ayushi857-dev/signalist-trading-platform.git
+```
+
+### 2. Navigate to the Project
 
 ```bash
 cd signalist-trading-platform
+```
+
+### 3. Install Dependencies
+
+```bash
 npm install
 ```
 
-### 2. Configure environment variables
+### 4. Configure Environment Variables
 
-Copy the example file and fill in your own values:
+Create your local environment file:
 
 ```bash
 cp .env.example .env
 ```
 
-| Variable | Purpose | Where to get it |
-| --- | --- | --- |
-| `MONGODB_URI` | Database connection string | Atlas → Connect → Drivers |
-| `BETTER_AUTH_SECRET` | Signs sessions. Use any long random string. | `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"` |
-| `BETTER_AUTH_URL` | App URL | `http://localhost:3000` for local development |
-| `NEXT_PUBLIC_FINNHUB_API_KEY` | Market data (browser) | https://finnhub.io |
-| `FINNHUB_API_KEY` | Market data (server) | https://finnhub.io (same key) |
-| `NODEMAILER_EMAIL` | Sender address | Your Gmail address |
-| `NODEMAILER_PASSWORD` | Gmail app password | https://myaccount.google.com/apppasswords (requires 2-Step Verification) |
-| `GEMINI_API_KEY` | AI news summaries | https://aistudio.google.com/app/apikey |
+On Windows PowerShell, you can also use:
 
-Never commit `.env` to version control. It is already listed in `.gitignore`.
+```powershell
+Copy-Item .env.example .env
+```
 
-### 3. Run
+Add your own credentials to `.env`:
+
+| Variable | Description |
+|---|---|
+| `MONGODB_URI` | MongoDB connection string |
+| `BETTER_AUTH_SECRET` | Authentication secret |
+| `BETTER_AUTH_URL` | Application URL |
+| `NEXT_PUBLIC_FINNHUB_API_KEY` | Client-side market data key |
+| `FINNHUB_API_KEY` | Server-side market data key |
+| `NODEMAILER_EMAIL` | Email sender address |
+| `NODEMAILER_PASSWORD` | Gmail App Password |
+| `GEMINI_API_KEY` | Google Gemini API key |
+
+**Security Notice:** Never commit `.env` or expose API keys, database credentials, authentication secrets, or email passwords in your repository.
+
+### 5. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-Open http://localhost:3000, create an account, and sign in.
+Open your browser:
 
-## Scripts
+```text
+http://localhost:3000
+```
+
+Create an account and explore the platform.
+
+---
+
+## 📜 Available Scripts
 
 | Command | Description |
-| --- | --- |
-| `npm run dev` | Start the development server with Turbopack |
-| `npm run build` | Create a production build |
-| `npm start` | Run the production build |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm start` | Start production server |
 | `npm run lint` | Run ESLint |
-| `npm run test:db` | Check the MongoDB connection |
+| `npm run test:db` | Test MongoDB connection |
 
-## Project structure
+---
 
-```
-app/                  Routes: (auth) sign-in and sign-up, (root) dashboard, profile, stock pages
-components/           Shared UI, forms, navigation and market widgets
-lib/actions/          Server actions for auth, market data and watchlist
-lib/better-auth/      Authentication configuration
-lib/inngest/          Background jobs and email prompts
-lib/nodemailer/      Email templates and transport
-database/             Mongoose connection and models
-public/               Logo, icons and images
-```
+## 🛣️ Future Improvements
 
-## Known limitations
+Signalist is an evolving project. Potential improvements include:
 
-- The watchlist button does not yet save to the database. Only reading the watchlist is connected.
-- Profile editing and password change are not available yet. The profile page is read-only.
-- Market data widgets are embedded from TradingView and load from their servers, so they need an internet connection.
-- This project has no brokerage, portfolio, or trading features, and no real account balances.
-- The Google Fonts used by the layout need internet access when building.
+- [ ] Persistent database-backed watchlists.
+- [ ] Profile editing and password management.
+- [ ] Portfolio tracking and analytics.
+- [ ] Advanced financial dashboards.
+- [ ] Improved market alert functionality.
+- [ ] More comprehensive financial analytics.
+- [ ] Additional AI-powered market research tools.
 
-## Contributing
+---
 
-Issues and pull requests are welcome. Please keep secrets out of commits and test sign-up and sign-in before submitting changes.
+## ⚠️ Current Project Scope
 
-## License
+Signalist is currently a stock market information and analytics platform, not a brokerage or live-trading application.
 
-No license has been added yet. Add a `LICENSE` file before publishing, so others know how they may use the code.
+Some functionality is still under development:
+
+- Watchlist saving is not yet connected to persistent database storage.
+- Profile editing and password changes are not yet available.
+- TradingView widgets require an internet connection.
+- Brokerage execution, real portfolios, and account balances are not implemented.
+
+Market information should not be treated as personalized investment advice.
+
+---
+
+## 👩‍💻 Connect With the Developer
+
+### Ayushi Shukla
+
+**AI/ML Practitioner | Technology Builder | Full-Stack Developer**
+
+I am passionate about building technology-driven products and exploring the intersection of Artificial Intelligence, Machine Learning, software engineering, and business.
+
+My interests include:
+
+- Artificial Intelligence and Machine Learning
+- Generative AI and AI Agents
+- Full-Stack Web Development
+- Data Analytics and Intelligent Systems
+- Building practical, user-focused technology products
+
+I enjoy learning by building, experimenting with modern technologies, and turning ideas into functional software experiences.
+
+**My goal:** Build impactful technology products that solve real-world problems.
+
+<p align="center">
+  <a href="https://github.com/ayushi857-dev">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+
+<p align="center">
+  <b>Built with passion for technology, financial data, and intelligent software.</b>
+  <br />
+  <br />
+  ⭐ If you find Signalist interesting, consider starring the repository!
+  <br />
+  <br />
+  <a href="https://github.com/ayushi857-dev/signalist-trading-platform">
+    <img src="https://img.shields.io/badge/⭐%20Star%20Signalist-16A34A?style=for-the-badge" />
+  </a>
+</p>
